@@ -13,6 +13,6 @@ godot --path demo
 godot --headless --path demo --quit-after 120
 ```
 
-For a compiled export, install matching Godot export templates, add a Windows Desktop/Web preset under Project → Export and export outside the source tree. The downloadable Windows package also supplies the official runtime and a launcher.
+For a compiled export, install matching Godot export templates, add a Windows Desktop/Web preset under Project → Export and export outside the source tree. No precompiled Windows package is included; use the source demo with Godot.
 
 The root scripts are additional source excerpts. The interaction excerpt requires the animated house and its named nodes from the full RPG. The full RPG is not included, so reviewers can reproduce the weather study but cannot build the full RPG from this repository.
